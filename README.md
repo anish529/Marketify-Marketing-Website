@@ -77,7 +77,7 @@ Author
 
 Anish Prajapati
 
-GitHub: "Your GitHub Profile" (https://github.com/)
+GitHub: (https://github.com/anish529/anish529)
 
 ---
 
